@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T20:26:02+09:00",
+  "updated_at": "2026-12-12T20:43:51+09:00",
   "events": [
     {
       "date": "2026-10-21",
@@ -44324,11 +44324,61 @@
     {
       "date": "2026-12-12",
       "pref": "大阪府",
+      "shop": "123門真店",
+      "city": "",
+      "type": "来店",
+      "detail": "コウタロー来店 （ジャンバリ.TV）",
+      "source": "https://slo-map.com/halls/8021",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "123門真店",
+      "city": "",
+      "type": "来店",
+      "detail": "黒木ねね来店 （その他取材・企画）",
+      "source": "https://slo-map.com/halls/8021",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "123難波店",
+      "city": "",
+      "type": "取材",
+      "detail": "取材",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/123%E9%9B%A3%E6%B3%A2%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "123鶴橋店",
+      "city": "",
+      "type": "来店",
+      "detail": "来店",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/123%E9%B6%B4%E6%A9%8B%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
       "shop": "ARROW namBa HIPS",
       "city": "",
       "type": "来店",
       "detail": "来店",
       "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/ARROW%20namBa%20HIPS",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "ARROW 松原店",
+      "city": "",
+      "type": "来店",
+      "detail": "新開進来店 （ジャンバリ.TV）",
+      "source": "https://slo-map.com/halls/7941",
       "confidence": "公開掲載情報"
     },
     {
@@ -44357,6 +44407,16 @@
       "shop": "Amusement Zoneアズ千里センター",
       "city": "大阪府摂津市千里丘2-13-29",
       "type": "取材",
+      "detail": "取材 12/12(土)PS調査員虹 PR 12/12(土)10:00〜22:45 ※当日は撮影が行われる場合がありますのでご注意ください。 25",
+      "source": "https://www.p-world.co.jp/osaka/senri-center.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "Amusement Zoneアズ千里センター",
+      "city": "大阪府摂津市千里丘2-13-29",
+      "type": "取材",
       "detail": "取材 12/12(土)PS調査員虹 PR 12/12(土)10:00〜22:45 ※当日は撮影が行われる場合がありますのでご注意ください。 50",
       "source": "https://www.p-world.co.jp/osaka/senri-center.htm",
       "confidence": "公開掲載情報"
@@ -44377,8 +44437,48 @@
       "shop": "DAITOYO Prime",
       "city": "大阪府大阪市北区小松原町4-32",
       "type": "取材",
+      "detail": "取材 ☆PS調査員ULTIMATE☆ PR 12/12(土)10:00〜22:45 ★朝一入場整理券はセブンコンパスにて発行いたします★ 15",
+      "source": "https://www.p-world.co.jp/osaka/daitoyo-prime.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "DAITOYO Prime",
+      "city": "大阪府大阪市北区小松原町4-32",
+      "type": "取材",
       "detail": "取材 ☆PS調査員ULTIMATE☆ PR 12/12(土)10:00〜22:45 ★朝一入場整理券はセブンコンパスにて発行いたします★ 43",
       "source": "https://www.p-world.co.jp/osaka/daitoyo-prime.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "HYPER ARROW深井店",
+      "city": "",
+      "type": "取材",
+      "detail": "取材",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/HYPER%20ARROW%E6%B7%B1%E4%BA%95%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "MEGAフェイス1300淀川",
+      "city": "",
+      "type": "来店",
+      "detail": "来店",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/MEGA%E3%83%95%E3%82%A7%E3%82%A4%E3%82%B91300%E6%B7%80%E5%B7%9D",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "NIKO NIKO 大和田店",
+      "city": "大阪府門真市常称寺町17-12",
+      "type": "取材",
+      "detail": "取材 スクープTV全力取材オレンジ♪ PR 12/12(土)10:00〜22:35 /hallList-body hallList-footer 前へ",
+      "source": "https://www.p-world.co.jp/cgi-bin/touroku_in.cgi",
       "confidence": "公開掲載情報"
     },
     {
@@ -44394,11 +44494,61 @@
     {
       "date": "2026-12-12",
       "pref": "大阪府",
+      "shop": "P.E.KING OF KINGS 1333 高槻",
+      "city": "",
+      "type": "取材",
+      "detail": "取材",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/P.E.KING%20OF%20KINGS%201333%20%E9%AB%98%E6%A7%BB",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "P.E.KING OF KINGS 1333 高槻店",
+      "city": "",
+      "type": "取材",
+      "detail": "取材",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/P.E.KING%20OF%20KINGS%201333%20%E9%AB%98%E6%A7%BB",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "P．E．KING OF KINGS1007 大阪本店",
+      "city": "大阪府大阪市旭区高殿六丁目16番20号",
+      "type": "取材",
+      "detail": "取材 ジャンバリ潜入取材炎‼ PR 12/12(土)10:00〜23:00 41",
+      "source": "https://www.p-world.co.jp/osaka/kok1007osakahonten.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "SUPER COSMO PREMIUM 柏原店",
+      "city": "大阪府柏原市片山町15番22号",
+      "type": "取材",
+      "detail": "取材 3×3STAR取材 PR 12/12(土)10:00〜 整理券配布は9：45～ 11",
+      "source": "https://www.p-world.co.jp/osaka/scpkashiwara.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
       "shop": "SUPER COSMO PREMIUM 柏原店",
       "city": "大阪府柏原市片山町15番22号",
       "type": "取材",
       "detail": "取材 3×3STAR取材 PR 12/12(土)10:00〜 整理券配布は9：45～ 42",
       "source": "https://www.p-world.co.jp/osaka/scpkashiwara.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "SUPER COSMO PREMIUM 泉南店",
+      "city": "大阪府泉南市信達市場1428-1",
+      "type": "取材",
+      "detail": "取材 【オフミーグラレポ】取材！！ PR 12/12(土)10:00〜22:50 整理券配布はAM9:30となります！ 49",
+      "source": "https://www.p-world.co.jp/osaka/scp-sennan.htm",
       "confidence": "公開掲載情報"
     },
     {
@@ -44424,6 +44574,26 @@
     {
       "date": "2026-12-12",
       "pref": "大阪府",
+      "shop": "SUPER COSMO PREMIUM堺店",
+      "city": "大阪府堺市西区浜寺石津町東2丁1番5号",
+      "type": "来店",
+      "detail": "来店 タカアキさん＆きみやすさん来店 PR 12/12(土)10:00〜17:00 12月12日（土）抽選時間は【9：30】開始です！ 7",
+      "source": "https://www.p-world.co.jp/osaka/s-cosmo-city-acty.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "VENICE東大阪店",
+      "city": "大阪府東大阪市川中3-30",
+      "type": "取材",
+      "detail": "取材 回胴リサーチ＆パチ嬢みき来店！ PR 12/12(土)10:00〜22:40 50",
+      "source": "https://www.p-world.co.jp/osaka/venice-higasshi.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
       "shop": "がちゃぽん菱江店",
       "city": "",
       "type": "来店",
@@ -44434,11 +44604,81 @@
     {
       "date": "2026-12-12",
       "pref": "大阪府",
-      "shop": "アミューズ吹田岸辺",
-      "city": "",
+      "shop": "はりまや中もず店",
+      "city": "大阪府堺市北区百舌鳥梅北町5-472",
       "type": "取材",
-      "detail": "取材",
-      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%82%A2%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%BA%E5%90%B9%E7%94%B0%E5%B2%B8%E8%BE%BA%E5%BA%97",
+      "detail": "取材 一意専心 PR 12/12(土) 24",
+      "source": "https://www.p-world.co.jp/osaka/harimaya-nakamozu.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "アミスター生野店",
+      "city": "大阪府大阪市生野区巽中2-14-18",
+      "type": "来店",
+      "detail": "来店 らむさん来店！ PR 12/12(土)10:00〜22:45 人気インフルエンサーが来店！アミスターに目が離せない！ 42",
+      "source": "https://www.p-world.co.jp/osaka/amistad.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "アミューズ八尾",
+      "city": "大阪府八尾市高美町7-5-20",
+      "type": "取材",
+      "detail": "取材 ゴールドハート PR 12/12(土)10:00〜22:40 35",
+      "source": "https://www.p-world.co.jp/osaka/amuse-yao.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "アミューズ八尾店",
+      "city": "",
+      "type": "来店",
+      "detail": "来店",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%82%A2%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%BA%E5%85%AB%E5%B0%BE%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "アミューズ吹田岸辺",
+      "city": "大阪府吹田市岸部南1丁目2番8号",
+      "type": "取材",
+      "detail": "取材 《水・光懸かる取材》同時開催！ PR 12/12(土)10:00〜23:00 AM9時30分シャッフル開始！ご来店お待ちしております！ 31",
+      "source": "https://www.p-world.co.jp/osaka/amuse-s.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "アミューズ豊中",
+      "city": "大阪府豊中市穂積2丁目4番1号",
+      "type": "取材",
+      "detail": "取材 ゴールドハート PR 12/12(土)10:00〜23:00 38",
+      "source": "https://www.p-world.co.jp/osaka/amuse-toyonaka.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "アミューズ豊中",
+      "city": "大阪府豊中市穂積2丁目4番1号",
+      "type": "来店",
+      "detail": "来店 あちゃん来店 PR 12/12(土)10:00〜23:00 36",
+      "source": "https://www.p-world.co.jp/osaka/amuse-toyonaka.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "アミューズ豊中",
+      "city": "大阪府豊中市穂積2丁目4番1号",
+      "type": "来店",
+      "detail": "来店 舞遁らむ来店 PR 12/12(土)10:00〜23:00 37",
+      "source": "https://www.p-world.co.jp/osaka/amuse-toyonaka.htm",
       "confidence": "公開掲載情報"
     },
     {
@@ -44474,11 +44714,31 @@
     {
       "date": "2026-12-12",
       "pref": "大阪府",
+      "shop": "イルサローネ みてじま店",
+      "city": "大阪府大阪市西淀川区御幣島1-15-8",
+      "type": "取材",
+      "detail": "取材 サンスポ取材 PR 12/12(土)10:00〜22:40 朝10時開店！入場整理券配布9:45予定！ 6",
+      "source": "https://www.p-world.co.jp/osaka/ilsalone-mitejima.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
       "shop": "イルサローネ泉佐野店",
       "city": "",
       "type": "取材",
       "detail": "取材",
       "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%AD%E3%83%BC%E3%83%8D%E6%B3%89%E4%BD%90%E9%87%8E%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "イルサローネ藤井寺店",
+      "city": "",
+      "type": "取材",
+      "detail": "取材",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%AD%E3%83%BC%E3%83%8D%E8%97%A4%E4%BA%95%E5%AF%BA%E5%BA%97",
       "confidence": "公開掲載情報"
     },
     {
@@ -44494,6 +44754,16 @@
     {
       "date": "2026-12-12",
       "pref": "大阪府",
+      "shop": "イル・サローネ阪急豊津店",
+      "city": "",
+      "type": "取材",
+      "detail": "取材",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%AD%E3%83%BC%E3%83%8D%E9%98%AA%E6%80%A5%E8%B1%8A%E6%B4%A5%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
       "shop": "イーグル R-1 十三駅東口店",
       "city": "",
       "type": "取材",
@@ -44504,11 +44774,21 @@
     {
       "date": "2026-12-12",
       "pref": "大阪府",
-      "shop": "ガリバー東大阪店",
-      "city": "",
+      "shop": "ウエスト守口",
+      "city": "大阪府守口市本町1丁目3-12",
       "type": "取材",
-      "detail": "取材",
-      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%82%AC%E3%83%AA%E3%83%90%E3%83%BC%E6%9D%B1%E5%A4%A7%E9%98%AA%E5%BA%97",
+      "detail": "取材 スロ6キャノンショットマグナム PR 12/12(土)10:00〜22:30 AM9：40 入場抽選開始♬ 43",
+      "source": "https://www.p-world.co.jp/osaka/west-moriguchi.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "ガリバー摂津店",
+      "city": "大阪府摂津市別府2-30-14",
+      "type": "来店",
+      "detail": "来店 ちなつさん初来店！ PR 12/12(土)10:00〜 44",
+      "source": "https://www.p-world.co.jp/osaka/gulliver-s.htm",
       "confidence": "公開掲載情報"
     },
     {
@@ -44519,6 +44799,16 @@
       "type": "来店",
       "detail": "来店",
       "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%82%AC%E3%83%AA%E3%83%90%E3%83%BC%E6%9D%B1%E5%A4%A7%E9%98%AA%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "ガリバー東大阪店",
+      "city": "大阪府東大阪市川田4-1-68",
+      "type": "取材",
+      "detail": "来店 ＯＮＥキープ収録来店 PR 12/12(土)09:45〜16:00 ジャンバリ潜入来店取材【究炎】 ＡＭ10：00 ＯＰＥＮ 18",
+      "source": "https://www.p-world.co.jp/osaka/p-gulliver.htm",
       "confidence": "公開掲載情報"
     },
     {
@@ -44537,8 +44827,28 @@
       "shop": "キコーナ八尾太子堂店",
       "city": "大阪府八尾市植松町8-3-28",
       "type": "取材",
+      "detail": "取材 ジャンバリ取材究炎 潜入取材 PR 12/12(土)10:00〜22:40 当日は撮影などがございます。来店の際はご留意ください。 13",
+      "source": "https://www.p-world.co.jp/osaka/kicona-yaotaishi.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "キコーナ八尾太子堂店",
+      "city": "大阪府八尾市植松町8-3-28",
+      "type": "取材",
       "detail": "取材 ジャンバリ取材究炎 潜入取材 PR 12/12(土)10:00〜22:40 当日は撮影などがございます。来店の際はご留意ください。 46",
       "source": "https://www.p-world.co.jp/osaka/kicona-yaotaishi.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "キコーナ吹田店",
+      "city": "大阪府吹田市西御旅町7-58",
+      "type": "周年",
+      "detail": "取材 ☆12月12日☆真骨超取材！☆ PR 12/12(土) 12月12日AM10時OPEN！入場整理9:30！12月周年月間！ 3",
+      "source": "https://www.p-world.co.jp/osaka/kicona-suita.htm",
       "confidence": "公開掲載情報"
     },
     {
@@ -44577,6 +44887,16 @@
       "shop": "キコーナ茨木彩都店",
       "city": "大阪府茨木市豊川3-1-5",
       "type": "来店",
+      "detail": "来店 エアリ来店（予定） PR 12/12(土)10:00〜16:00 ◇ AM 10:00 OPEN！ ◇ 入場整理 9：45 ◇ 17",
+      "source": "https://www.p-world.co.jp/osaka/kicona-ibarakisaito.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "キコーナ茨木彩都店",
+      "city": "大阪府茨木市豊川3-1-5",
+      "type": "来店",
       "detail": "来店 エアリ来店（予定） PR 12/12(土)10:00〜16:00 ◇ AM 10:00 OPEN！ ◇ 入場整理 9：45 ◇ 44",
       "source": "https://www.p-world.co.jp/osaka/kicona-ibarakisaito.htm",
       "confidence": "公開掲載情報"
@@ -44587,8 +44907,28 @@
       "shop": "キコーナ豊中上津島店",
       "city": "",
       "type": "来店",
-      "detail": "来店",
-      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%82%AD%E3%82%B3%E3%83%BC%E3%83%8A%E8%B1%8A%E4%B8%AD%E4%B8%8A%E6%B4%A5%E5%B3%B6%E5%BA%97",
+      "detail": "どれみ来店 （ジャンバリ.TV）",
+      "source": "https://slo-map.com/halls/7699",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "キコーナ豊中上津島店",
+      "city": "",
+      "type": "来店",
+      "detail": "安田蘭来店 （ジャンバリ.TV）",
+      "source": "https://slo-map.com/halls/7699",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "キコーナ野田南店",
+      "city": "大阪府大阪市福島区吉野1-20-23",
+      "type": "来店",
+      "detail": "来店 ☆真心さん三田悠貴さん来店☆ PR 12/12(土)10:00〜22:30 ☆抽選時間は9：40～！！ご来店、お待ちしております！！☆ 12",
+      "source": "https://www.p-world.co.jp/osaka/kicona-minami.htm",
       "confidence": "公開掲載情報"
     },
     {
@@ -44607,8 +44947,28 @@
       "shop": "キコーナ阪急豊中店",
       "city": "大阪府豊中市本町3-1-26 ティオ阪急豊中1階",
       "type": "来店",
+      "detail": "来店 パチ嬢なな様初来店 PR 12/12(土)10:00〜 12日（土）10時開店 抽選場所南側出入口 時間9：50～ 16",
+      "source": "https://www.p-world.co.jp/osaka/kicona-hankyutoyo.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "キコーナ阪急豊中店",
+      "city": "大阪府豊中市本町3-1-26 ティオ阪急豊中1階",
+      "type": "来店",
       "detail": "来店 パチ嬢なな様初来店 PR 12/12(土)10:00〜 12日（土）10時開店 抽選場所南側出入口 時間9：50～ 38",
       "source": "https://www.p-world.co.jp/osaka/kicona-hankyutoyo.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "キコーナ香里園北店",
+      "city": "大阪府寝屋川市香里新町27-18",
+      "type": "来店",
+      "detail": "来店 ☆三田 悠貴☆さん来店 PR 12/12(土)10:00〜20:00 三田 悠貴さん来店☆湯豆腐セット販売会☆整理券配布9：50☆ 20",
+      "source": "https://www.p-world.co.jp/osaka/kicona-kourienkita.htm",
       "confidence": "公開掲載情報"
     },
     {
@@ -44634,6 +44994,16 @@
     {
       "date": "2026-12-12",
       "pref": "大阪府",
+      "shop": "キコーナ香里園店",
+      "city": "大阪府寝屋川市香里南之町20-20-101",
+      "type": "来店",
+      "detail": "来店 二星しょうたさん来店 PR 12/12(土)10:00〜22:45 19",
+      "source": "https://www.p-world.co.jp/osaka/kicona-kourien.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
       "shop": "グランキコーナ堺店",
       "city": "大阪府堺市堺区翁橋町1-7-1",
       "type": "来店",
@@ -44654,11 +45024,61 @@
     {
       "date": "2026-12-12",
       "pref": "大阪府",
-      "shop": "ニコニコ住道店",
-      "city": "",
+      "shop": "グランキコーナ堺店",
+      "city": "大阪府堺市堺区翁橋町1-7-1",
+      "type": "来店",
+      "detail": "来店 可愛萌さん＆キョロちゃんさん PR 12/12(土)10:00〜 【大型新台入替】☆12月度最新機種13機種174台導入済み☆ 8",
+      "source": "https://www.p-world.co.jp/osaka/grankicona.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "グランキコーナ松原店",
+      "city": "大阪府松原市別所2-4-12",
       "type": "取材",
-      "detail": "取材",
-      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%83%8B%E3%82%B3%E3%83%8B%E3%82%B3%E4%BD%8F%E9%81%93%E5%BA%97",
+      "detail": "取材 KICONA THANKs取材 PR 12/12(土)10:00〜22:40 入場シャッフルは9:40開始‼ 45",
+      "source": "https://www.p-world.co.jp/osaka/grankicona-matsubara.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "グランキコーナ松原店",
+      "city": "大阪府松原市別所2-4-12",
+      "type": "来店",
+      "detail": "来店 愛波優子さん＆萬田千鶴さん来店 PR 12/12(土)10:00〜22:40 キコーナサンクスBOOT CAMP収録来店‼ 46",
+      "source": "https://www.p-world.co.jp/osaka/grankicona-matsubara.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "スロット123梅田店",
+      "city": "",
+      "type": "来店",
+      "detail": "来店",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%82%B9%E3%83%AD%E3%83%83%E3%83%88123%E6%A2%85%E7%94%B0%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "ダイアナ枚方店",
+      "city": "大阪府枚方市甲斐田東町8-1",
+      "type": "来店",
+      "detail": "来店 ☆シーズーさん実践来店☆ PR 12/12(土) 9:30～入場抽選 ※当日は生配信を行います。 27",
+      "source": "https://www.p-world.co.jp/osaka/himawari.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "ニコニコ住道店",
+      "city": "大阪府大東市住道1-2-22",
+      "type": "取材",
+      "detail": "取材 スクープTV全力取材オレンジ PR 12/12(土)10:00〜22:30 40",
+      "source": "https://www.p-world.co.jp/osaka/suminodou-engel.htm",
       "confidence": "公開掲載情報"
     },
     {
@@ -44687,6 +45107,16 @@
       "shop": "ニコニコ寝屋川店スロット館",
       "city": "大阪府寝屋川市川勝町13-1",
       "type": "来店",
+      "detail": "来店 PS調査員来店 PR 12/12(土)10:00〜 23",
+      "source": "https://www.p-world.co.jp/osaka/n-nikoniko.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "ニコニコ寝屋川店スロット館",
+      "city": "大阪府寝屋川市川勝町13-1",
+      "type": "来店",
       "detail": "来店 PS調査員来店 PR 12/12(土)10:00〜 49",
       "source": "https://www.p-world.co.jp/osaka/n-nikoniko.htm",
       "confidence": "公開掲載情報"
@@ -44699,6 +45129,26 @@
       "type": "取材",
       "detail": "スクープTV全力取材(ホワイト) （スクープTV）",
       "source": "https://slo-map.com/halls/7810",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "ニコニコ枚方店",
+      "city": "大阪府枚方市茄子作5-1240-1",
+      "type": "取材",
+      "detail": "取材 スクープTV全力取材 PR 12/12(土)10:00〜22:40 34",
+      "source": "https://www.p-world.co.jp/osaka/nikoniko-hirakata.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "パールサーティーン",
+      "city": "大阪府大阪市淀川区十三東2-9-7",
+      "type": "取材",
+      "detail": "取材 １２月１２日ＰＳ調査員取材予定 PR 12/12(土)10:00〜 14",
+      "source": "https://www.p-world.co.jp/osaka/pearl13.htm",
       "confidence": "公開掲載情報"
     },
     {
@@ -44737,8 +45187,58 @@
       "shop": "ベニス吉田店",
       "city": "大阪府東大阪市吉田本町3丁目5番25号",
       "type": "取材",
+      "detail": "取材 クイーンズPARADE PR 12/12(土)10:00〜23:00 21",
+      "source": "https://www.p-world.co.jp/osaka/venice-yoshita.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "ベニス吉田店",
+      "city": "大阪府東大阪市吉田本町3丁目5番25号",
+      "type": "取材",
       "detail": "取材 クイーンズPARADE PR 12/12(土)10:00〜23:00 48",
       "source": "https://www.p-world.co.jp/osaka/venice-yoshita.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "ベニス布施店本館・新館",
+      "city": "大阪府東大阪市足代北2-1-2",
+      "type": "取材",
+      "detail": "取材 PS調査員来店RED!! PR 12/12(土)10:00〜22:45 48",
+      "source": "https://www.p-world.co.jp/osaka/venice-fuse.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "ベニス江坂新館・本館",
+      "city": "大阪府吹田市豊津町14-26",
+      "type": "来店",
+      "detail": "来店 よしきさん、来店!! PR 12/12(土)10:00〜 28",
+      "source": "https://www.p-world.co.jp/osaka/venice-esaka-shinkan.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "ベラジオ江の木町店",
+      "city": "大阪府吹田市江の木町1番27",
+      "type": "取材",
+      "detail": "来店 【徹底対抗】ぽぽちゃさん来店！ PR 12/12(土)10:00〜22:30 【徹底対抗】ぽぽちゃさん来店×サイクロン虹取材決行！ 30",
+      "source": "https://www.p-world.co.jp/osaka/bellagio-enoki.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "ベラジオ深江橋店",
+      "city": "大阪府大阪市東成区深江北1-2-5",
+      "type": "取材",
+      "detail": "取材 初開催■ZEAL取材 PR 12/12(土)10:00〜22:40 ■抽選 9：45～ ■寿司投げ取材・超塊 29",
+      "source": "https://www.p-world.co.jp/osaka/bellagio-fukaebashi.htm",
       "confidence": "公開掲載情報"
     },
     {
@@ -44764,11 +45264,61 @@
     {
       "date": "2026-12-12",
       "pref": "大阪府",
+      "shop": "マジックバード２",
+      "city": "大阪府大阪市天王寺区玉造元町7-19",
+      "type": "来店",
+      "detail": "来店 助六・えりスロさん来店(予定) PR 12/12(土) スロット整理券は9：30より３階駐車場にて配布します。 22",
+      "source": "https://www.p-world.co.jp/osaka/magicbird2.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
       "shop": "マルハンなんば新館",
       "city": "",
       "type": "取材",
       "detail": "取材",
       "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%83%9E%E3%83%AB%E3%83%8F%E3%83%B3%E3%81%AA%E3%82%93%E3%81%B0%E6%96%B0%E9%A4%A8",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "マルハン加島店",
+      "city": "",
+      "type": "取材",
+      "detail": "取材",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%83%9E%E3%83%AB%E3%83%8F%E3%83%B3%E5%8A%A0%E5%B3%B6%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "マルハン梅田店",
+      "city": "",
+      "type": "来店",
+      "detail": "来店",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%83%9E%E3%83%AB%E3%83%8F%E3%83%B3%E6%A2%85%E7%94%B0%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "ラクエンプラス",
+      "city": "大阪府堺市西区浜寺船尾町東2丁180番地",
+      "type": "来店",
+      "detail": "来店 スロパチガール来店 PR 12/12(土) 33",
+      "source": "https://www.p-world.co.jp/osaka/rakuenplus.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "京橋会館＆GENESIS",
+      "city": "大阪府大阪市都島区東野田町3丁目10-21",
+      "type": "来店",
+      "detail": "来店 12月12日(土)【なっきーさん】実践来店 PR 12/12(土)10:00〜16:00 近隣住民の皆様との申し合わせにより、整理券配布時間を【9:30】に変更しております。 2",
+      "source": "https://www.p-world.co.jp/osaka/genesis.htm",
       "confidence": "公開掲載情報"
     },
     {
@@ -44835,20 +45385,30 @@
       "date": "2026-12-12",
       "pref": "大阪府",
       "shop": "１２３河内長野店",
-      "city": "",
+      "city": "大阪府河内長野市上原西町11-7",
       "type": "取材",
-      "detail": "取材",
-      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/123%E6%B2%B3%E5%86%85%E9%95%B7%E9%87%8E%E5%BA%97",
+      "detail": "取材 トリニティ＆フラッグコンボ取材 PR 12/12(土) 当日は撮影が行われる場合がございますのでご注意下さいませ。 26",
+      "source": "https://www.p-world.co.jp/osaka/kawachinagano123.htm",
       "confidence": "公開掲載情報"
     },
     {
       "date": "2026-12-12",
       "pref": "大阪府",
       "shop": "１２３泉佐野店",
+      "city": "大阪府泉佐野市上町3丁目1205番1",
+      "type": "取材",
+      "detail": "取材 123トリニティ取材 PR 12/12(土)10:00〜22:30 全館10時開幕‼整理券配布時間9:45予定 ご来店の準備を！ 39",
+      "source": "https://www.p-world.co.jp/osaka/123izumisano.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "１２３泉北店",
       "city": "",
       "type": "取材",
       "detail": "取材",
-      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/123%E6%B3%89%E4%BD%90%E9%87%8E%E5%BA%97",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/123%E6%B3%89%E5%8C%97%E5%BA%97",
       "confidence": "公開掲載情報"
     },
     {
@@ -44867,7 +45427,27 @@
       "shop": "１２３門真店",
       "city": "大阪府門真市三ツ島３丁目１４番３８号",
       "type": "来店",
+      "detail": "来店 【コウタロー】さん来店 PR 12/12(土) 4",
+      "source": "https://www.p-world.co.jp/osaka/123kadoma.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "１２３門真店",
+      "city": "大阪府門真市三ツ島３丁目１４番３８号",
+      "type": "来店",
       "detail": "来店 【黒木ねね】さん来店 PR 12/12(土) 34",
+      "source": "https://www.p-world.co.jp/osaka/123kadoma.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "１２３門真店",
+      "city": "大阪府門真市三ツ島３丁目１４番３８号",
+      "type": "来店",
+      "detail": "来店 【黒木ねね】さん来店 PR 12/12(土) 5",
       "source": "https://www.p-world.co.jp/osaka/123kadoma.htm",
       "confidence": "公開掲載情報"
     },
@@ -44879,6 +45459,16 @@
       "type": "取材",
       "detail": "取材",
       "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/123%2BN%E6%9D%BE%E5%8E%9F%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "１２３＋Ｎ羽曳野店",
+      "city": "大阪府羽曳野市広瀬186番1",
+      "type": "取材",
+      "detail": "取材 ★123トリニティ取材予定★ PR 12/12(土)10:00〜 10",
+      "source": "https://www.p-world.co.jp/osaka/habikino123.htm",
       "confidence": "公開掲載情報"
     },
     {
@@ -44903,6 +45493,36 @@
     },
     {
       "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "ＡＲＲＯＷ 松原店",
+      "city": "大阪府松原市大堀1-1-7",
+      "type": "来店",
+      "detail": "来店 新開 進さん来店！ジャンバリ炎 PR 12/12(土)10:00〜23:00 シャッフル9:40★ARROWのKEN ブログ更新 9",
+      "source": "https://www.p-world.co.jp/osaka/arrow-matsubara.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "ＡＲＲＯＷ志紀店",
+      "city": "大阪府八尾市志紀町1丁目123番地外",
+      "type": "来店",
+      "detail": "来店 ｙｔｒさん来店予定 PR 12/12(土)10:00〜22:45 整理券配布9:45～開始となります。 47",
+      "source": "https://www.p-world.co.jp/osaka/arrowshiki.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "大阪府",
+      "shop": "Ｇ－ＯＮＥ 枚方宮之阪店",
+      "city": "大阪府枚方市宮之阪3-6-25",
+      "type": "取材",
+      "detail": "来店 ★ガチなな来店取材★ PR 12/12(土)10:00〜23:00 32",
+      "source": "https://www.p-world.co.jp/osaka/g-onemiyanosaka.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
       "pref": "奈良県",
       "shop": "PAO 王寺本店",
       "city": "",
@@ -44919,6 +45539,16 @@
       "type": "その他",
       "detail": "BEYONDthe奈良 （DMMぱちタウン）",
       "source": "https://slo-map.com/halls/6902",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "奈良県",
+      "shop": "Premium Five",
+      "city": "奈良県生駒郡斑鳩町幸前1-13-29",
+      "type": "取材",
+      "detail": "取材 DMM取材 PR 12/12(土)10:00〜22:40",
+      "source": "https://www.p-world.co.jp/nara/premiumfive.htm",
       "confidence": "公開掲載情報"
     },
     {
@@ -44949,6 +45579,26 @@
       "type": "来店",
       "detail": "来店",
       "source": "https://horulog.com/hall/%E5%A5%88%E8%89%AF%E7%9C%8C/Premium%20Five",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "奈良県",
+      "shop": "SUPER COSMO PREMIUM 香芝店",
+      "city": "",
+      "type": "来店",
+      "detail": "来店",
+      "source": "https://horulog.com/hall/%E5%A5%88%E8%89%AF%E7%9C%8C/SUPER%20COSMO%20PREMIUM%E9%A6%99%E8%8A%9D%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "奈良県",
+      "shop": "SUPER COSMO PREMIUM香芝店",
+      "city": "",
+      "type": "取材",
+      "detail": "取材",
+      "source": "https://horulog.com/hall/%E5%A5%88%E8%89%AF%E7%9C%8C/SUPER%20COSMO%20PREMIUM%E9%A6%99%E8%8A%9D%E5%BA%97",
       "confidence": "公開掲載情報"
     },
     {
@@ -44994,6 +45644,16 @@
     {
       "date": "2026-12-12",
       "pref": "奈良県",
+      "shop": "キコーナJR奈良駅前店",
+      "city": "",
+      "type": "来店",
+      "detail": "コウイチ来店 （ジャンバリ.TV）",
+      "source": "https://slo-map.com/halls/6844",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "奈良県",
       "shop": "フェイス860橿原",
       "city": "",
       "type": "来店",
@@ -45009,6 +45669,16 @@
       "type": "来店",
       "detail": "はにてん来店 （その他取材・企画）",
       "source": "https://slo-map.com/halls/6875",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "奈良県",
+      "shop": "マルハン大安寺店",
+      "city": "奈良県奈良市大安寺西3-10-5",
+      "type": "来店",
+      "detail": "来店 政重ゆうきさん初来店！ PR 12/12(土)10:00〜23:00 朝10時開店 抽選開始は9時40分 2",
+      "source": "https://www.p-world.co.jp/nara/maruhan-daianji.htm",
       "confidence": "公開掲載情報"
     },
     {
@@ -45094,6 +45764,26 @@
     {
       "date": "2026-12-12",
       "pref": "奈良県",
+      "shop": "マルハン橿原北店",
+      "city": "奈良県橿原市十市町443",
+      "type": "来店",
+      "detail": "来店 来店：しのけん来店 PR 12/12(土)10:00〜23:00 朝10時開店 LINE抽選朝８時～9時40分まで 3",
+      "source": "https://www.p-world.co.jp/nara/maruhan-kashihara-k.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "奈良県",
+      "shop": "マルハン法隆寺インター店",
+      "city": "",
+      "type": "来店",
+      "detail": "ドパスロ!ウォーター調査隊来店 （ドパスロ！）",
+      "source": "https://slo-map.com/halls/6908",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-12",
+      "pref": "奈良県",
       "shop": "マルマン吉野店",
       "city": "",
       "type": "その他",
@@ -45104,11 +45794,41 @@
     {
       "date": "2026-12-13",
       "pref": "大阪府",
+      "shop": "123+N布施店",
+      "city": "",
+      "type": "来店",
+      "detail": "来店",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/123%2BN%E5%B8%83%E6%96%BD%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-13",
+      "pref": "大阪府",
+      "shop": "123河内長野店",
+      "city": "",
+      "type": "その他",
+      "detail": "グランドフラッグ （FLAG HUNTER）",
+      "source": "https://slo-map.com/halls/7929",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-13",
+      "pref": "大阪府",
       "shop": "123門真宮前店",
       "city": "",
       "type": "来店",
       "detail": "来店",
       "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/123%E9%96%80%E7%9C%9F%E5%AE%AE%E5%89%8D%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-13",
+      "pref": "大阪府",
+      "shop": "ARROW八尾駅前店",
+      "city": "",
+      "type": "取材",
+      "detail": "ジャンバリ潜入来店取材・煌(ピンク) （ジャンバリ.TV）",
+      "source": "https://slo-map.com/halls/7873",
       "confidence": "公開掲載情報"
     },
     {
@@ -45164,6 +45884,16 @@
     {
       "date": "2026-12-13",
       "pref": "大阪府",
+      "shop": "K'ZONE鳳",
+      "city": "",
+      "type": "取材",
+      "detail": "TRIPLE XXX取材 （イベゲッツ）",
+      "source": "https://slo-map.com/halls/12371",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-13",
+      "pref": "大阪府",
       "shop": "アミスター生野店",
       "city": "",
       "type": "取材",
@@ -45176,9 +45906,29 @@
       "pref": "大阪府",
       "shop": "アミスター生野店",
       "city": "",
+      "type": "その他",
+      "detail": "戦極~一球入魂~ （パチスロ必勝本）",
+      "source": "https://slo-map.com/halls/7349",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-13",
+      "pref": "大阪府",
+      "shop": "アミスター生野店",
+      "city": "",
       "type": "来店",
       "detail": "来店",
       "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%82%A2%E3%83%9F%E3%82%B9%E3%82%BF%E3%83%BC%E7%94%9F%E9%87%8E%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-13",
+      "pref": "大阪府",
+      "shop": "イルサローネ東住吉",
+      "city": "",
+      "type": "来店",
+      "detail": "でちゃう編集部来店(とこなっつ) （でちゃう！）",
+      "source": "https://slo-map.com/halls/7416",
       "confidence": "公開掲載情報"
     },
     {
@@ -45194,11 +45944,41 @@
     {
       "date": "2026-12-13",
       "pref": "大阪府",
+      "shop": "イーグル アールワン 十三駅東口店",
+      "city": "",
+      "type": "来店",
+      "detail": "アツ姫来店 （アツ姫）",
+      "source": "https://slo-map.com/halls/12679",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-13",
+      "pref": "大阪府",
+      "shop": "ガイア上六店",
+      "city": "",
+      "type": "取材",
+      "detail": "取材",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%82%AC%E3%82%A4%E3%82%A2%E4%B8%8A%E5%85%AD%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-13",
+      "pref": "大阪府",
       "shop": "ガイア上六店",
       "city": "",
       "type": "来店",
       "detail": "来店",
       "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%82%AC%E3%82%A4%E3%82%A2%E4%B8%8A%E5%85%AD%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-13",
+      "pref": "大阪府",
+      "shop": "ガイア上六店",
+      "city": "",
+      "type": "その他",
+      "detail": "販売会 （DMMぱちタウン）",
+      "source": "https://slo-map.com/halls/7276",
       "confidence": "公開掲載情報"
     },
     {
@@ -45264,6 +46044,16 @@
     {
       "date": "2026-12-13",
       "pref": "大阪府",
+      "shop": "プレミアSLOT LAB淡路西店",
+      "city": "",
+      "type": "来店",
+      "detail": "エクシーズ調査員来店 （ジャンバリ.TV）",
+      "source": "https://slo-map.com/halls/7320",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-13",
+      "pref": "大阪府",
       "shop": "マルハンメガシティ堺",
       "city": "",
       "type": "来店",
@@ -45299,6 +46089,56 @@
       "type": "来店",
       "detail": "来店",
       "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E5%A4%A7%E6%AD%A3%E3%82%A6%E3%82%A8%E3%82%B9%E3%83%88",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-13",
+      "pref": "奈良県",
+      "shop": "プレミオ高取店",
+      "city": "",
+      "type": "その他",
+      "detail": "ふらわーうぃざーど （うぃざーどすろっと）",
+      "source": "https://slo-map.com/halls/6904",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-13",
+      "pref": "奈良県",
+      "shop": "ベニス奈良店",
+      "city": "",
+      "type": "取材",
+      "detail": "スロパチステーション来店取材(紫) （スロパチステーション）",
+      "source": "https://slo-map.com/halls/6846",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-13",
+      "pref": "奈良県",
+      "shop": "マルハン上牧店",
+      "city": "",
+      "type": "その他",
+      "detail": "すろ姫【赤】 （スロイズム＆パチイズム）",
+      "source": "https://slo-map.com/halls/6906",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-13",
+      "pref": "奈良県",
+      "shop": "マルハン大安寺店",
+      "city": "",
+      "type": "来店",
+      "detail": "じゃんばり潜入来店取(炎ぱちんこ) （ジャンバリ.TV）",
+      "source": "https://slo-map.com/halls/6847",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-13",
+      "pref": "奈良県",
+      "shop": "マルハン大安寺店",
+      "city": "",
+      "type": "取材",
+      "detail": "ジャンバリ潜入来店取材 （ジャンバリ.TV）",
+      "source": "https://slo-map.com/halls/6847",
       "confidence": "公開掲載情報"
     },
     {
@@ -45347,6 +46187,16 @@
       "shop": "マルハン大安寺店",
       "city": "奈良県奈良市大安寺西3-10-5",
       "type": "取材",
+      "detail": "取材 じゃんばり潜入来店取材 炎 PR 12/13(日)10:00〜23:00 朝10時開店 抽選開始は9時40分 6",
+      "source": "https://www.p-world.co.jp/nara/maruhan-daianji.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-13",
+      "pref": "奈良県",
+      "shop": "マルハン大安寺店",
+      "city": "奈良県奈良市大安寺西3-10-5",
+      "type": "取材",
       "detail": "取材 じゃんばり潜入来店取材 炎 PR 12/13(日)10:00〜23:00 朝10時開店 抽選開始は9時40分 9",
       "source": "https://www.p-world.co.jp/nara/maruhan-daianji.htm",
       "confidence": "公開掲載情報"
@@ -45358,6 +46208,16 @@
       "city": "奈良県奈良市大安寺西3-10-5",
       "type": "取材",
       "detail": "取材 ジャンバリ潜入来店取材 PR 12/13(日)10:00〜23:00 朝10時開店 抽選開始は9時40分 10",
+      "source": "https://www.p-world.co.jp/nara/maruhan-daianji.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-13",
+      "pref": "奈良県",
+      "shop": "マルハン大安寺店",
+      "city": "奈良県奈良市大安寺西3-10-5",
+      "type": "取材",
+      "detail": "取材 ジャンバリ潜入来店取材 PR 12/13(日)10:00〜23:00 朝10時開店 抽選開始は9時40分 5",
       "source": "https://www.p-world.co.jp/nara/maruhan-daianji.htm",
       "confidence": "公開掲載情報"
     },
@@ -45386,6 +46246,16 @@
       "pref": "奈良県",
       "shop": "マルハン橿原北店",
       "city": "",
+      "type": "来店",
+      "detail": "でちゃう編集部来店(三毛桜ゆう) （でちゃう！）",
+      "source": "https://slo-map.com/halls/6879",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-13",
+      "pref": "奈良県",
+      "shop": "マルハン橿原北店",
+      "city": "",
       "type": "取材",
       "detail": "取材",
       "source": "https://horulog.com/hall/%E5%A5%88%E8%89%AF%E7%9C%8C/%E3%83%9E%E3%83%AB%E3%83%8F%E3%83%B3%E6%A9%BF%E5%8E%9F%E5%8C%97%E5%BA%97",
@@ -45399,6 +46269,26 @@
       "type": "来店",
       "detail": "来店 三毛桜ゆう来店 PR 12/13(日)10:00〜23:00 LINE抽選朝８時～9時40分まで",
       "source": "https://www.p-world.co.jp/nara/maruhan-kashihara-k.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-13",
+      "pref": "奈良県",
+      "shop": "マルハン橿原北店",
+      "city": "",
+      "type": "その他",
+      "detail": "関西大戦 （でちゃう！）",
+      "source": "https://slo-map.com/halls/6879",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-13",
+      "pref": "奈良県",
+      "shop": "マルマン吉野店",
+      "city": "",
+      "type": "取材",
+      "detail": "パチ&スロ必勝本Sスマ取材 （パチスロ必勝本）",
+      "source": "https://slo-map.com/halls/6919",
       "confidence": "公開掲載情報"
     },
     {
@@ -45494,6 +46384,26 @@
     {
       "date": "2026-12-15",
       "pref": "大阪府",
+      "shop": "123門真店",
+      "city": "",
+      "type": "来店",
+      "detail": "来店",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/123%E9%96%80%E7%9C%9F%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-15",
+      "pref": "大阪府",
+      "shop": "ARROW栂店",
+      "city": "",
+      "type": "取材",
+      "detail": "取材",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/ARROW%E6%A0%82%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-15",
+      "pref": "大阪府",
       "shop": "ARROW栂店",
       "city": "",
       "type": "来店",
@@ -45544,11 +46454,51 @@
     {
       "date": "2026-12-15",
       "pref": "大阪府",
+      "shop": "リッチウエル 本店",
+      "city": "",
+      "type": "取材",
+      "detail": "取材",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%83%AA%E3%83%83%E3%83%81%E3%82%A6%E3%82%A8%E3%83%AB%E6%9C%AC%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-15",
+      "pref": "大阪府",
+      "shop": "リッチウエル本店",
+      "city": "",
+      "type": "来店",
+      "detail": "来店",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%83%AA%E3%83%83%E3%83%81%E3%82%A6%E3%82%A8%E3%83%AB%E6%9C%AC%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-15",
+      "pref": "大阪府",
+      "shop": "楽園なんば店",
+      "city": "",
+      "type": "来店",
+      "detail": "来店",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E6%A5%BD%E5%9C%92%E3%81%AA%E3%82%93%E3%81%B0%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-15",
+      "pref": "大阪府",
       "shop": "１２３門真店",
       "city": "",
       "type": "取材",
       "detail": "取材",
       "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/123%E9%96%80%E7%9C%9F%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-16",
+      "pref": "大阪府",
+      "shop": "ARROW八尾駅前店",
+      "city": "",
+      "type": "取材",
+      "detail": "取材",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/ARROW%E5%85%AB%E5%B0%BE%E9%A7%85%E5%89%8D%E5%BA%97",
       "confidence": "公開掲載情報"
     },
     {
@@ -45584,6 +46534,16 @@
     {
       "date": "2026-12-16",
       "pref": "奈良県",
+      "shop": "スーパードーム大和高田店",
+      "city": "奈良県大和高田市大字曽大根125-1",
+      "type": "来店",
+      "detail": "来店 ペロリナさん来店！！ PR 12/16(水)12:00〜21:00 リニューアルオープン初日！！12時開店！！",
+      "source": "https://www.p-world.co.jp/nara/superdome-yamato.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-16",
+      "pref": "奈良県",
       "shop": "マルハン大安寺店",
       "city": "奈良県奈良市大安寺西3-10-5",
       "type": "取材",
@@ -45599,6 +46559,16 @@
       "type": "取材",
       "detail": "取材 ジャンバリ潜入来店取材 雷 PR 12/16(水)10:00〜23:00 朝10時開店 抽選開始は9時40分 /hallList-body hallList-footer",
       "source": "https://www.p-world.co.jp/cgi-bin/touroku_in.cgi",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-16",
+      "pref": "奈良県",
+      "shop": "マルハン大安寺店",
+      "city": "奈良県奈良市大安寺西3-10-5",
+      "type": "取材",
+      "detail": "取材 ジャンバリ潜入来店取材 雷 PR 12/16(水)10:00〜23:00 朝10時開店 抽選開始は9時40分 8",
+      "source": "https://www.p-world.co.jp/nara/maruhan-daianji.htm",
       "confidence": "公開掲載情報"
     },
     {
@@ -45663,6 +46633,16 @@
     },
     {
       "date": "2026-12-17",
+      "pref": "大阪府",
+      "shop": "楽園 なんば店",
+      "city": "",
+      "type": "取材",
+      "detail": "取材",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E6%A5%BD%E5%9C%92%E3%81%AA%E3%82%93%E3%81%B0%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-17",
       "pref": "奈良県",
       "shop": "ARROW大和小泉店",
       "city": "",
@@ -45679,6 +46659,16 @@
       "type": "取材",
       "detail": "取材",
       "source": "https://horulog.com/hall/%E5%A5%88%E8%89%AF%E7%9C%8C/ARROW%E5%A4%A9%E7%90%86%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-17",
+      "pref": "奈良県",
+      "shop": "フェイス860橿原",
+      "city": "",
+      "type": "来店",
+      "detail": "来店",
+      "source": "https://horulog.com/hall/%E5%A5%88%E8%89%AF%E7%9C%8C/%E3%83%95%E3%82%A7%E3%82%A4%E3%82%B9860%E6%A9%BF%E5%8E%9F",
       "confidence": "公開掲載情報"
     },
     {
@@ -45755,10 +46745,20 @@
       "date": "2026-12-18",
       "pref": "奈良県",
       "shop": "スーパードーム大和高田店",
-      "city": "",
+      "city": "奈良県大和高田市大字曽大根125-1",
       "type": "来店",
-      "detail": "来店",
-      "source": "https://horulog.com/hall/%E5%A5%88%E8%89%AF%E7%9C%8C/%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%89%E3%83%BC%E3%83%A0%E5%A4%A7%E5%92%8C%E9%AB%98%E7%94%B0%E5%BA%97",
+      "detail": "来店 じゅりそんさん初来店！！ PR 12/18(金)10:00〜22:40",
+      "source": "https://www.p-world.co.jp/nara/superdome-yamato.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-18",
+      "pref": "奈良県",
+      "shop": "マルハン大安寺",
+      "city": "",
+      "type": "取材",
+      "detail": "取材",
+      "source": "https://horulog.com/hall/%E5%A5%88%E8%89%AF%E7%9C%8C/%E3%83%9E%E3%83%AB%E3%83%8F%E3%83%B3%E5%A4%A7%E5%AE%89%E5%AF%BA%E5%BA%97",
       "confidence": "公開掲載情報"
     },
     {
@@ -45768,6 +46768,106 @@
       "city": "奈良県奈良市大安寺西3-10-5",
       "type": "取材",
       "detail": "取材 アツ姫独自取材 剛腕のリアル PR 12/18(金)10:00〜23:00 朝10時開店 抽選開始は9時40分 /hallList-body hallList-footer",
+      "source": "https://www.p-world.co.jp/cgi-bin/touroku_in.cgi",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-18",
+      "pref": "奈良県",
+      "shop": "マルハン大安寺店",
+      "city": "奈良県奈良市大安寺西3-10-5",
+      "type": "取材",
+      "detail": "取材 アツ姫独自取材 剛腕のリアル PR 12/18(金)10:00〜23:00 朝10時開店 抽選開始は9時40分 10",
+      "source": "https://www.p-world.co.jp/nara/maruhan-daianji.htm",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-19",
+      "pref": "大阪府",
+      "shop": "キコーナJR吹田駅前店",
+      "city": "",
+      "type": "取材",
+      "detail": "取材",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%82%AD%E3%82%B3%E3%83%BC%E3%83%8AJR%E5%90%B9%E7%94%B0%E9%A7%85%E5%89%8D%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-19",
+      "pref": "大阪府",
+      "shop": "キコーナ八尾太子堂店",
+      "city": "",
+      "type": "取材",
+      "detail": "取材",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%82%AD%E3%82%B3%E3%83%BC%E3%83%8A%E5%85%AB%E5%B0%BE%E5%A4%AA%E5%AD%90%E5%A0%82%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-19",
+      "pref": "大阪府",
+      "shop": "キコーナ大東店",
+      "city": "",
+      "type": "取材",
+      "detail": "取材",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%82%AD%E3%82%B3%E3%83%BC%E3%83%8A%E5%A4%A7%E6%9D%B1%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-19",
+      "pref": "大阪府",
+      "shop": "キコーナ富田林店",
+      "city": "",
+      "type": "取材",
+      "detail": "取材",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%82%AD%E3%82%B3%E3%83%BC%E3%83%8A%E5%AF%8C%E7%94%B0%E6%9E%97%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-19",
+      "pref": "大阪府",
+      "shop": "キコーナ寝屋川南店",
+      "city": "",
+      "type": "取材",
+      "detail": "取材",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%82%AD%E3%82%B3%E3%83%BC%E3%83%8A%E5%AF%9D%E5%B1%8B%E5%B7%9D%E5%8D%97%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-19",
+      "pref": "大阪府",
+      "shop": "キコーナ茨木店",
+      "city": "",
+      "type": "取材",
+      "detail": "取材",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%82%AD%E3%82%B3%E3%83%BC%E3%83%8A%E8%8C%A8%E6%9C%A8%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-19",
+      "pref": "大阪府",
+      "shop": "キコーナ西田辺店",
+      "city": "",
+      "type": "取材",
+      "detail": "取材",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%82%AD%E3%82%B3%E3%83%BC%E3%83%8A%E8%A5%BF%E7%94%B0%E8%BE%BA%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-19",
+      "pref": "大阪府",
+      "shop": "グランキコーナ鶴見店",
+      "city": "",
+      "type": "取材",
+      "detail": "取材",
+      "source": "https://horulog.com/hall/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E3%82%B0%E3%83%A9%E3%83%B3%E3%82%AD%E3%82%B3%E3%83%BC%E3%83%8A%E9%B6%B4%E8%A6%8B%E5%BA%97",
+      "confidence": "公開掲載情報"
+    },
+    {
+      "date": "2026-12-19",
+      "pref": "奈良県",
+      "shop": "スーパードーム大和高田店",
+      "city": "奈良県大和高田市大字曽大根125-1",
+      "type": "取材",
+      "detail": "取材 超極誓取材！！ PR 12/19(土)10:00〜22:40 /hallList-body hallList-footer 前へ",
       "source": "https://www.p-world.co.jp/cgi-bin/touroku_in.cgi",
       "confidence": "公開掲載情報"
     }
@@ -45782,6 +46882,6 @@
       "スロマップ/大阪府"
     ],
     "errors": [],
-    "total": 4577
+    "total": 4687
   }
 }
